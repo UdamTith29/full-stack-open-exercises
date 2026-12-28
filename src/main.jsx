@@ -8,6 +8,8 @@ import UnicafeApp from './part1/Exercises16-111.jsx'
 import AnecdotesApp from './part1/Exercises112-114.jsx'
 import Review from './part0/Review.jsx'
 import NoteSinglePageApp from './part0/SPA.jsx'
+import CourseInfoStep6 from './part2/courseinfo/Step6.jsx'
+import Phonebook from './part2/phonebook/Phonebook.jsx'
 
 const Main = () => {
   return (
@@ -24,6 +26,10 @@ const Main = () => {
         <Route path='/part1/unicafe' element={<UnicafeApp />} />
 
         <Route path='/part1/anecdotes' element={<AnecdotesApp />} />
+
+        <Route path='/part2/course-info' element={<CourseInfoStep6 />} />
+
+        <Route path='/part2/phonebook' element={<Phonebook />} />
       </Routes>
     </BrowserRouter>
   )

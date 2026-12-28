@@ -20,8 +20,8 @@ const Home = () => {
 
       <h3>Part 2</h3>
       <ul>
-        <li>courseinfo</li>
-        <li>phonebook</li>
+        <li><Link to='/part2/course-info'>Course Info</Link></li>
+        <li><Link to='/part2/phonebook'>Phonebook</Link></li>
         <li>countries</li>
       </ul>
     </div>
