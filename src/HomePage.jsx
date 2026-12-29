@@ -22,7 +22,7 @@ const Home = () => {
       <ul>
         <li><Link to='/part2/course-info'>Course Info</Link></li>
         <li><Link to='/part2/phonebook'>Phonebook</Link></li>
-        <li>countries</li>
+        <li><Link to='/part2/countries'>Countries</Link></li>
       </ul>
     </div>
   )
