@@ -40,9 +40,9 @@ app.use(cors({
   origin: 'http://localhost:5173'
 }))
 
-app.get('/', (request, response) => {
-  response.send('<h1>Hello Node.js & Express</h1>')
-})
+// app.get('/', (request, response) => {
+//   response.send('<h1>Hello Node.js & Express</h1>')
+// })
 
 app.get('/info', (request, response) => {
   const total = persons.length 
