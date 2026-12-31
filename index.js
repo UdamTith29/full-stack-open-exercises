@@ -28,7 +28,8 @@ let persons = [
 
 app.use(express.json())
 
-app.use(express.static('dist'))
+const path = require('path')
+app.use(express.static(path.join(__dirname, 'dist')))
 
 morgan.token('body', (request) => {
   return JSON.stringify(request.body)
